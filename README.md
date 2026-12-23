@@ -1,6 +1,9 @@
 # Medicine Reminder (MERN)
 Users log in, add medicines with date and time, see Due Now / Upcoming / Missed labels and mark them Taken. Learning project only, not a medical product.
 
+## Live link
+Live link : https://capstone-project-1-unm7.onrender.com
+
 ## Features
 Register, login, logout; add, view, edit, delete; mark as taken; today's dashboard in time order; protected pages; labels refresh every minute.
 Rule: Due Now from the set time for 30 minutes, then Missed. Editing a medicine resets it to Pending.
